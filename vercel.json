@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/mediapipe/models/hand_landmarker.task",
+      "destination": "https://cdn.jsdelivr.net/gh/cobangpt-web/face-puzzle-camera-game@main/public/mediapipe/models/hand_landmarker.task"
+    },
+    {
+      "source": "/mediapipe/wasm/:path*",
+      "destination": "https://cdn.jsdelivr.net/gh/cobangpt-web/face-puzzle-camera-game@main/public/mediapipe/wasm/:path*"
+    }
+  ]
+}
